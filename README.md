@@ -1,226 +1,288 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=2,22,30&text=KYAW%20ZAYAR%20MIN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Focused%20Engineer&descAlignY=60&descSize=17" width="100%" alt="Kyaw Zayar Min banner"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=180&color=0:142B45,100:2563EB&text=KYAW%20ZAYAR%20MIN&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&height=180\&color=0:142B45,100:2563EB\&text=KYAW%20ZAYAR%20MIN\&fontSize=40\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer\&descAlignY=60\&descSize=16)" width="100%" alt="Kyaw Zayar Min - Software Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;PHP+%7C+Laravel+%7C+Node.js;React+%7C+Vue.js+%7C+JavaScript;RESTful+API+%7C+Database+Design;Linux+VPS+%7C+Nginx+%7C+CI%2FCD;Building+Reliable+Business+Applications" alt="Typing animation"/>
+### Building reliable, secure, and maintainable software solutions.
 
-### Building reliable software. Solving real problems. Improving every day.
+**Backend Engineering · Full Stack Development · System Design · Deployment**
 
-📍 Myanmar &nbsp; • &nbsp; 💻 Full Stack Development &nbsp; • &nbsp; ⚙️ Backend Engineering
+Yangon, Myanmar
 
-<br/>
+\<br/>
 
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/kyaw-kyaw-72a9a6439">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/kyaw321312ka-del">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://kyaw321312ka-del.github.io/my-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+\<a href="mailto\:kyaw321312ka\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-Contact%20Me-142B45?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-142B45?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/kyaw-kyaw-72a9a6439](https://www.linkedin.com/in/kyaw-kyaw-72a9a6439)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
+\<a href="[https://github.com/kyaw321312ka-del](https://github.com/kyaw321312ka-del)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
+\<a href="[https://kyaw321312ka-del.github.io/my-portfolio/](https://kyaw321312ka-del.github.io/my-portfolio/)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=kyaw321312ka-del&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views"/>
+\<img src="[https://komarev.com/ghpvc/?username=kyaw321312ka-del&style=flat-square&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=kyaw321312ka-del\&style=flat-square\&color=2563EB\&label=PROFILE+VIEWS)" alt="Profile views"/>
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hello! I'm **Kyaw Zayar Min**, a Full Stack Developer from Myanmar with a strong focus on backend development and building practical web applications.
-
-I enjoy turning business requirements into reliable software solutions. My work covers backend development, API design, database management, frontend integration, and application deployment.
-
-- 💻 Developing web applications with **PHP, Laravel, Node.js, React, and Vue.js**.
-- ⚙️ Building RESTful APIs, authentication flows, and business logic.
-- 🗄️ Working with relational databases, database relationships, and query optimization.
-- 🔐 Applying authentication, authorization, validation, and secure coding practices.
-- 🚀 Deploying applications to Linux VPS and shared hosting environments.
-- 🛠️ Working with Nginx, PM2, Docker, SSH, and GitHub Actions.
-- 🌱 Continuously improving my skills in software architecture, testing, and system design.
-
-**My engineering goal:** Build software that is secure, maintainable, useful, and aligned with real business needs.
+\</div>
 
 ---
 
-## 🧰 Technical Skills
+## Professional Profile
 
-### Backend Development
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/REST_API-0F766E?style=flat-square" alt="REST API"/>
-</p>
+I'm **Kyaw Zayar Min**, a Software Engineer and Full Stack Developer from Myanmar, focused on backend engineering and business application development.
 
-### Frontend Development
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-</p>
+I build web applications by translating business requirements into practical technical solutions. My experience covers backend development, RESTful API design, relational database management, frontend integration, authentication, and application deployment.
 
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
-</p>
+I work primarily with **PHP, Laravel, Node.js, React, and Vue.js**, with an interest in software architecture, system design, application security, and engineering best practices.
 
-### DevOps, Deployment & Tools
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
-  <img src="https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white" alt="PM2"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
-</p>
+### Areas of Focus
 
-### Engineering Practices
-- Object-Oriented Programming (OOP), SOLID principles, and clean code
-- MVC and layered application architecture
-- RESTful API design and integration
-- Authentication, authorization, and role-based access control
-- Relational database design, indexing, and transactions
-- Git-based collaboration and CI/CD workflows
+- **Backend Engineering:** Developing APIs, business logic, authentication, and application workflows.
+- **Software Architecture:** Organizing application responsibilities using MVC, layered architecture, services, and repositories.
+- **Database Engineering:** Designing relational schemas, managing relationships, transactions, and query performance.
+- **Application Security:** Implementing authentication, authorization, role-based access control, and input validation.
+- **Deployment & Infrastructure:** Deploying applications to Linux environments using Nginx, PM2, Docker, and CI/CD workflows.
+- **Engineering Practices:** Applying OOP, SOLID principles, maintainable code, and problem-solving approaches.
 
 ---
 
-## 🚀 Featured Projects
+## Technical Expertise
 
-### 1. Training Management System
-**Laravel · PHP · MySQL · JavaScript**
+### Backend Engineering
 
-A business application for managing training operations and related administrative workflows.
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP"/>
+&#x20; \<img src="[https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square\&logo=laravel\&logoColor=white)" alt="Laravel"/>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>
+&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)" alt="Express.js"/>
+&#x20; \<img src="[https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square](https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square)" alt="RESTful APIs"/>
+\</p>
 
-**Key areas:**
+### Frontend Engineering
+
+\<p>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React"/>   \<img src="[https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square\&logo=vuedotjs\&logoColor=white)" alt="Vue.js"/>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/> \</p>
+
+### Database Engineering
+
+\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white](https://img.shields.io/badge/MariaDB-003545?style=flat-square\&logo=mariadb\&logoColor=white)" alt="MariaDB"/> \</p>
+
+- Relational database design and normalization
+- Database relationships and query optimization
+- Transactions and data consistency
+- ORM and query builder usage
+
+### DevOps & Infrastructure
+
+\<p>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux"/>   \<img src="[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)" alt="Nginx"/>   \<img src="[https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white](https://img.shields.io/badge/PM2-2B037A?style=flat-square\&logo=pm2\&logoColor=white)" alt="PM2"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)" alt="GitHub Actions"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)" alt="Postman"/> \</p>
+
+- Linux VPS configuration and application deployment
+- Nginx reverse proxy and web server configuration
+- Node.js process management with PM2
+- Docker and Docker Compose workflows
+- GitHub Actions CI/CD automation
+- SSH-based deployment and environment configuration
+
+### Software Engineering Practices
+
+- Object-Oriented Programming (OOP)
+- SOLID principles and DRY
+- MVC and layered architecture
+- Service and Repository patterns
+- Dependency Injection and DTOs
+- RESTful API design
+- Authentication and Role-Based Access Control (RBAC)
+- Git-based collaboration and CI/CD
+
+---
+
+## Selected Engineering Projects
+
+### 01. Training Management System
+
+**Full Stack Development | Laravel · PHP · MySQL**
+
+A business-oriented application designed to manage training operations, student enrollment, instructor administration, employee management, and financial workflows.
+
+**Core Modules**
+
 - Course, category, schedule, and session management
 - Student enrollment and progress tracking
+- Instructor and student administration
 - Attendance management and QR-based attendance workflows
-- Role-based access control for different user types
-- Payment records, invoices, and financial workflows
+- Payment records, invoices, and financial management
 - Employee records, leave management, salary contracts, and payroll
 
-**Engineering focus:** Modular application structure, business-rule implementation, relational database design, authorization, and maintainability.
+**Engineering Contributions**
 
-### 2. NYX Tournament Management System
-**Node.js · Express · Prisma · MariaDB/MySQL · Flutter**
+- Organized application responsibilities using MVC, services, and repositories within a layered structure.
+- Implemented role-based authorization using middleware, Laravel Policies, and Gates.
+- Developed business workflows involving attendance, payments, and payroll.
+- Worked with relational database relationships and transactional business operations.
+- Configured Docker-based development and GitHub Actions deployment workflows.
 
-A tournament management platform designed to support badminton tournament operations.
+**Technologies:** PHP, Laravel, MySQL, Blade, Tailwind CSS, Alpine.js, Vite, Docker, Nginx, GitHub Actions.
 
-**Key areas:**
-- Backend API development
-- User registration and email OTP verification workflow
-- Role-based user access
-- Tournament and match management
-- Database schema and ORM integration
-- Backend deployment and environment configuration
+---
 
-**Engineering focus:** API structure, server-side validation, authentication workflows, database integration, and deployment.
+### 02. NYX Tournament Management System
 
-### 3. GogoDelivery
-**Laravel · PHP · MySQL · Vue.js / JavaScript**
+**Backend Development & Deployment | Node.js · Express · Prisma · MariaDB · Flutter**
 
-A delivery-oriented business application with role-based workflows.
+A badminton tournament management platform designed to support tournament operations, player management, authentication, and frontend integration.
 
-**Key areas:**
-- Admin and staff workflows
-- Shop and biker-related operations
+**Core Features**
+
+- User registration and email OTP verification
+- Authentication and token-based session management
+- Player profiles and tournament-related data
+- Backend API integration with the Flutter application
+- Tournament and match management workflows
+
+**Engineering Contributions**
+
+- Developed RESTful API endpoints using Express.js.
+- Implemented email OTP verification before permanent account creation.
+- Implemented bearer-token authentication and token revocation.
+- Managed database schema changes using Prisma migrations.
+- Configured GitHub Actions for automated testing, database migration, and deployment.
+- Deployed the backend to a Node.js hosting environment using SSH and cPanel.
+
+**Technologies:** Node.js, Express.js, Prisma ORM, MariaDB, REST APIs, GitHub Actions, SSH, Namecheap cPanel.
+
+---
+
+### 03. Campus Food Ordering System
+
+**Full Stack Development | PHP · MySQL · JavaScript**
+
+A campus food ordering platform supporting customer ordering, staff order processing, administration, payment records, refunds, notifications, and reporting.
+
+**Core Features**
+
+- Food menu browsing and ordering
+- Shopping cart and order processing
+- Administrative and staff workflows
+- Payment records and refund management
+- Customer authentication and role-based permissions
+- Notifications and reporting
+
+**Engineering Contributions**
+
+- Implemented authentication using local login and Google OAuth.
+- Applied role-based permissions for administrators, staff, and customers.
+- Used database transactions and row locking to help maintain stock consistency during concurrent orders.
+- Applied idempotency to reduce duplicate order processing.
+- Organized application code using OOP, SOLID principles, repositories, DTOs, and dependency injection.
+
+**Technologies:** PHP, MySQL, JavaScript, Google OAuth 2.0, Google reCAPTCHA, PHPMailer, DomPDF, Ratchet WebSocket.
+
+---
+
+### 04. GogoDelivery
+
+**Application Development | Laravel · PHP**
+
+A delivery-oriented business application supporting different operational roles and delivery workflows.
+
+**Core Features**
+
+- Administrator and staff operations
+- Shop-related workflows
+- Biker operations
+- Delivery status management
 - Backend business logic and database integration
-- Role-based access and application management
 
-### 4. NYX Banking Application
-**Next.js · React · TypeScript · Appwrite · Plaid · Dwolla**
+**Technologies:** Laravel, PHP, Vite, MySQL.
+
+---
+
+### 05. NYX Banking Application
+
+**Application Development | Next.js · React · TypeScript**
 
 A banking application project focused on financial workflows and third-party service integration.
 
-**Key areas:**
+**Core Areas**
+
 - User authentication
 - Banking-related application workflows
-- Financial data integration
-- Frontend and backend service communication
+- Financial service integration
+- Frontend and backend communication
 
-### 5. Personal Portfolio
-**React · JavaScript · Vite · Tailwind CSS**
-
-A responsive portfolio website presenting my background, technical skills, and development projects.
-
-🌐 [Visit my portfolio](https://kyaw321312ka-del.github.io/my-portfolio/)
+**Technologies:** Next.js, React, TypeScript, Appwrite, Plaid, Dwolla.
 
 ---
 
-## ☁️ Deployment & Infrastructure Experience
+## Deployment & Infrastructure
 
-I have hands-on experience deploying and managing web applications in Linux server environments.
+I have practical experience deploying and maintaining applications in Linux server environments.
 
-- Configuring **Nginx** as a web server and reverse proxy.
-- Running Node.js applications with **PM2**.
-- Managing application environment variables and SSH access.
-- Deploying React applications to VPS environments.
-- Deploying Node.js APIs to hosting environments.
-- Automating deployment workflows with **GitHub Actions**.
-- Working with Docker-based development and deployment workflows.
+My deployment workflow includes:
 
-I value repeatable deployments, environment separation, secure configuration, and post-deployment verification.
+1. Preparing application environments and configuration.
+2. Managing application dependencies and environment variables.
+3. Configuring Nginx and application process management.
+4. Deploying frontend and backend applications to hosting environments.
+5. Automating deployment workflows with GitHub Actions.
+6. Verifying application availability after deployment.
 
----
-
-## 🏗️ Engineering Approach
-
-My approach to software development is guided by three principles:
-
-1. **Understand the business** — Clarify requirements, workflows, and constraints before choosing a solution.
-2. **Build with quality** — Focus on security, readable code, reliable data handling, and maintainable architecture.
-3. **Improve continuously** — Review implementation decisions, learn from problems, and improve the system over time.
-
-I prefer choosing technology based on project requirements rather than adding complexity without a clear benefit.
+I value repeatable deployments, environment separation, secure configuration, and reliable application operation.
 
 ---
 
-## 📊 GitHub Statistics
+## Engineering Philosophy
 
-<div align="center">
+My approach to software engineering is guided by three principles:
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kyaw321312ka-del&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyaw321312ka-del&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Top languages"/>
+**1. Understand the Business**
 
-<br/>
+Understand the problem, requirements, user workflows, and constraints before choosing a technical solution.
 
-<img src="https://streak-stats.demolab.com/?user=kyaw321312ka-del&hide_border=true&theme=transparent" alt="GitHub streak"/>
+**2. Engineer for Quality**
 
-</div>
+Prioritize security, data integrity, readable code, maintainable architecture, and reliable application behavior.
+
+**3. Improve Continuously**
+
+Learn from implementation challenges, review technical decisions, and improve software quality over time.
+
+I believe good engineering is not about using the most complicated technology. It is about choosing an appropriate solution that meets the requirements and remains maintainable as the system grows.
 
 ---
 
-## 📫 Connect With Me
+## GitHub Activity
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/kyaw-kyaw-72a9a6439">
-  <img src="https://img.shields.io/badge/LinkedIn-Kyaw%20Zayar%20Min-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/kyaw321312ka-del">
-  <img src="https://img.shields.io/badge/GitHub-kyaw321312ka--del-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://kyaw321312ka-del.github.io/my-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=kyaw321312ka-del&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=kyaw321312ka-del\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)" alt="GitHub statistics"/>
 
-<br/><br/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kyaw321312ka-del&layout=compact&hide_border=true&langs_count=8&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=kyaw321312ka-del\&layout=compact\&hide_border=true\&langs_count=8\&theme=transparent)" alt="Most used languages"/>
 
-**Let's connect, share ideas, and build meaningful software.**
+\<br/>
 
-<sub>© 2026 Kyaw Zayar Min · Full Stack Developer</sub>
+\<img src="[https://streak-stats.demolab.com/?user=kyaw321312ka-del&hide_border=true&theme=transparent](https://streak-stats.demolab.com/?user=kyaw321312ka-del\&hide_border=true\&theme=transparent)" alt="GitHub contribution streak"/>
 
-</div>
+\</div>
+
+---
+
+## Connect
+
+\<div align="center">
+
+\<a href="mailto\:kyaw321312ka\@gmail.com">Email\</a> ·
+\<a href="[https://www.linkedin.com/in/kyaw-kyaw-72a9a6439](https://www.linkedin.com/in/kyaw-kyaw-72a9a6439)">LinkedIn\</a> ·
+\<a href="[https://github.com/kyaw321312ka-del](https://github.com/kyaw321312ka-del)">GitHub\</a> ·
+\<a href="[https://kyaw321312ka-del.github.io/my-portfolio/](https://kyaw321312ka-del.github.io/my-portfolio/)">Portfolio\</a>
+
+\<br/>\<br/>
+
+**Open to connecting with developers, engineers, and technology teams.**
+
+\<sub>© 2026 Kyaw Zayar Min · Software Engineer\</sub>
+
+\</div>
