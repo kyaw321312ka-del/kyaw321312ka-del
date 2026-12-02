@@ -1,6 +1,6 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=180&color=0:142B45,100:2563EB&text=KYAW%20ZAYAR%20MIN&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&height=180\&color=0:142B45,100:2563EB\&text=KYAW%20ZAYAR%20MIN\&fontSize=40\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer\&descAlignY=60\&descSize=16)" width="100%" alt="Kyaw Zayar Min - Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:142B45,100:2563EB&text=KYAW%20ZAYAR%20MIN&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%" alt="Kyaw Zayar Min - Software Engineer"/>
 
 ### Building reliable, secure, and maintainable software solutions.
 
@@ -8,26 +8,26 @@
 
 Yangon, Myanmar
 
-\<br/>
+<br/>
 
-\<a href="mailto\:kyaw321312ka\@gmail.com">
-&#x20; \<img src="[https://img.shields.io/badge/Email-Contact%20Me-142B45?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-142B45?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/kyaw-kyaw-72a9a6439](https://www.linkedin.com/in/kyaw-kyaw-72a9a6439)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-\<a href="[https://github.com/kyaw321312ka-del](https://github.com/kyaw321312ka-del)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-\<a href="[https://kyaw321312ka-del.github.io/my-portfolio/](https://kyaw321312ka-del.github.io/my-portfolio/)">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
-\</a>
+<a href="mailto:kyaw321312ka@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-142B45?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/kyaw-kyaw-72a9a6439">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/kyaw321312ka-del">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://kyaw321312ka-del.github.io/my-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=kyaw321312ka-del&style=flat-square&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=kyaw321312ka-del\&style=flat-square\&color=2563EB\&label=PROFILE+VIEWS)" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=kyaw321312ka-del&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
-\</div>
+</div>
 
 ---
 
@@ -54,21 +54,31 @@ I work primarily with **PHP, Laravel, Node.js, React, and Vue.js**, with an inte
 
 ### Backend Engineering
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP"/>
-&#x20; \<img src="[https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square\&logo=laravel\&logoColor=white)" alt="Laravel"/>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)" alt="Express.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square](https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square)" alt="RESTful APIs"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square" alt="RESTful APIs"/>
+</p>
 
 ### Frontend Engineering
 
-\<p>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React"/>   \<img src="[https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square\&logo=vuedotjs\&logoColor=white)" alt="Vue.js"/>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
 
 ### Database Engineering
 
-\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white](https://img.shields.io/badge/MariaDB-003545?style=flat-square\&logo=mariadb\&logoColor=white)" alt="MariaDB"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+</p>
 
 - Relational database design and normalization
 - Database relationships and query optimization
@@ -77,7 +87,15 @@ I work primarily with **PHP, Laravel, Node.js, React, and Vue.js**, with an inte
 
 ### DevOps & Infrastructure
 
-\<p>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux"/>   \<img src="[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)" alt="Nginx"/>   \<img src="[https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white](https://img.shields.io/badge/PM2-2B037A?style=flat-square\&logo=pm2\&logoColor=white)" alt="PM2"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)" alt="GitHub Actions"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)" alt="Postman"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white" alt="PM2"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+</p>
 
 - Linux VPS configuration and application deployment
 - Nginx reverse proxy and web server configuration
@@ -256,33 +274,33 @@ I believe good engineering is not about using the most complicated technology. I
 
 ## GitHub Activity
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=kyaw321312ka-del&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=kyaw321312ka-del\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kyaw321312ka-del&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kyaw321312ka-del&layout=compact&hide_border=true&langs_count=8&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=kyaw321312ka-del\&layout=compact\&hide_border=true\&langs_count=8\&theme=transparent)" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyaw321312ka-del&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://streak-stats.demolab.com/?user=kyaw321312ka-del&hide_border=true&theme=transparent](https://streak-stats.demolab.com/?user=kyaw321312ka-del\&hide_border=true\&theme=transparent)" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=kyaw321312ka-del&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="mailto\:kyaw321312ka\@gmail.com">Email\</a> ·
-\<a href="[https://www.linkedin.com/in/kyaw-kyaw-72a9a6439](https://www.linkedin.com/in/kyaw-kyaw-72a9a6439)">LinkedIn\</a> ·
-\<a href="[https://github.com/kyaw321312ka-del](https://github.com/kyaw321312ka-del)">GitHub\</a> ·
-\<a href="[https://kyaw321312ka-del.github.io/my-portfolio/](https://kyaw321312ka-del.github.io/my-portfolio/)">Portfolio\</a>
+<a href="mailto:kyaw321312ka@gmail.com">Email</a> ·
+<a href="https://www.linkedin.com/in/kyaw-kyaw-72a9a6439">LinkedIn</a> ·
+<a href="https://github.com/kyaw321312ka-del">GitHub</a> ·
+<a href="https://kyaw321312ka-del.github.io/my-portfolio/">Portfolio</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Open to connecting with developers, engineers, and technology teams.**
 
-\<sub>© 2026 Kyaw Zayar Min · Software Engineer\</sub>
+<sub>© 2026 Kyaw Zayar Min · Software Engineer</sub>
 
-\</div>
+</div>
